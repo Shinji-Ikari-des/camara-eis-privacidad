@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Cámara EIS</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1d1d1f; background: #fff; margin: 0; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 2em; }
+  .fecha { color: #666; margin-top: 0; }
+  .idioma { float: right; font-size: 0.9em; }
+  a { color: #0b57d0; }
+  li { margin: 0.3em 0; }
+  @media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } .fecha { color: #aaa; } a { color: #8ab4f8; } }
+</style>
+</head>
+<body>
+<main>
+<a class="idioma" href="index.html">Español</a>
+<h1>Cámara EIS Privacy Policy</h1>
+<p class="fecha">Last updated: December 11, 2026</p>
+
+<p>This policy explains what data the <strong>Cámara EIS</strong> app (package <code>com.shinji.camaraeis</code>), developed by <strong>Shinji</strong>, uses and what happens to it.</p>
+
+<p>In short: <strong>your photos, videos and audio recordings are processed and stored only on your phone.</strong> The app has no user accounts and no ads, does not sell data, and does not send your images to any server of its own.</p>
+
+<h2>1. Permissions and why they are needed</h2>
+<ul>
+  <li><strong>Camera:</strong> to show the preview and take photos and videos.</li>
+  <li><strong>Microphone:</strong> only to record the sound of videos. No sound is recorded outside videos.</li>
+  <li><strong>Motion and orientation sensors (gyroscope, accelerometer and compass):</strong> to stabilize videos, reduce hand shake in photos and know how the phone is rotated. This data is used on the spot and never leaves the phone.</li>
+  <li><strong>Notifications and foreground service:</strong> to show progress while the app finishes processing or stabilizing a video, even if you turn off the screen.</li>
+  <li><strong>Internet access:</strong> the app does not use it for its own features. It is added by the Google ML Kit libraries (see section 4).</li>
+</ul>
+<p>The app does not ask for your location, your contacts or access to other accounts.</p>
+
+<h2>2. Photos and videos</h2>
+<ul>
+  <li>All image processing (merging several frames, HDR, noise reduction, stabilization) happens on the phone itself.</li>
+  <li>Finished photos and videos are saved to your phone's gallery (camera folder). You can view, share or delete them from the gallery like any other photo.</li>
+  <li>While a photo or video is being processed, the app keeps temporary files in its private internal storage, which only the app can access. They are deleted when processing ends, or by the system when it needs space.</li>
+  <li>The app does not upload your photos or videos to the internet.</li>
+</ul>
+
+<h2>3. Face detection</h2>
+<p>To focus and set exposure on people, and in portrait mode, the app detects where faces and people are in the image. This happens on the phone and only to adjust that photo. <strong>No facial recognition is performed</strong> (nobody is identified). Face data is not stored or sent anywhere.</p>
+
+<h2>4. Third-party services: Google ML Kit</h2>
+<p>Face detection and subject segmentation use Google's <strong>ML Kit</strong> libraries, which process images on the phone. According to Google's documentation, ML Kit may send Google <strong>technical diagnostic and usage data</strong>, encrypted over HTTPS, to maintain and improve the service:</p>
+<ul>
+  <li>device information (manufacturer, model, OS version) and app information (package name and version);</li>
+  <li>device or installation identifiers;</li>
+  <li>performance data (for example, how long a detection takes), the configuration used (image format and size) and error codes.</li>
+</ul>
+<p>Some ML Kit models are also downloaded through Google Play services. More information:</p>
+<ul>
+  <li><a href="https://developers.google.com/ml-kit/android-data-disclosure">Data collected by ML Kit (Google)</a></li>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+</ul>
+<p>Apart from this, the app includes no analytics, advertising or tracking tools.</p>
+
+<h2>5. Settings</h2>
+<p>Your app preferences (mode, quality, video options, etc.) are stored only on the phone.</p>
+
+<h2>6. How to delete your data</h2>
+<ul>
+  <li>Photos and videos are deleted from the phone's gallery.</li>
+  <li>Settings and temporary files are deleted when you uninstall the app, or from system Settings &gt; Apps &gt; Cámara EIS &gt; Storage &gt; Clear data.</li>
+  <li>The developer keeps no copy of your data, so there is nothing else to delete on the developer's side.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect data from children.</p>
+
+<h2>8. Changes to this policy</h2>
+<p>If the way the app uses data changes, this page and the date above will be updated.</p>
+
+<h2>9. Contact</h2>
+<p>If you have any questions about this policy, write to <a href="mailto:shinjicamaraeis@gmail.com">shinjicamaraeis@gmail.com</a>.</p>
+</main>
+</body>
+</html>
